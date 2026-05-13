@@ -1,0 +1,6 @@
+framework module Pods_176OrivantaInnerwave {
+  umbrella header "Pods-176OrivantaInnerwave-umbrella.h"
+
+  export *
+  module * { export * }
+}
