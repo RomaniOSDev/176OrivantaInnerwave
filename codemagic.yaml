@@ -8,7 +8,7 @@ workflows:
           XCODE_WORKSPACE: "176OrivantaInnerwave.xcworkspace"
           XCODE_SCHEME: "176OrivantaInnerwave"
           BUNDLE_ID: "com.oli.0r1v6nt61nn3rw7v3"
-          APP_STORE_APP_ID: 6764544142
+          APP_STORE_APP_ID: 6756367614
         xcode: latest
         cocoapods: 1.14.2
       scripts:
